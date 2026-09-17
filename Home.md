@@ -21,7 +21,8 @@ Tagged `e3cnc-mainsail-v*` releases ship `mainsail.zip`, built by the
 
 ## Using this fork
 
-See [[Update Manager]] for pointing Moonraker's update manager at this fork.
+New here? Start with [[Quick Start]]. See [[Update Manager]] for pointing
+Moonraker's update manager at this fork.
 
 ## Source
 
