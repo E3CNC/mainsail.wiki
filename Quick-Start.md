@@ -3,7 +3,7 @@
 Get this fork running on your own machine in a few minutes.
 Pick the path that matches your setup:
 
-- **No web UI yet** → [[Fresh Install]]
+- **No Mainsail installed yet** → [[Fresh Install]]
 - **Upstream Mainsail already installed** → [[Replace Mainsail]]
 
 ## Either way, you need
