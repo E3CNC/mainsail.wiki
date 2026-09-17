@@ -11,7 +11,7 @@ Vue 3 + Vuetify 3 frontend talking to Moonraker over WebSocket.
 - Dashboard with CNC panels: WCS preview (G54–G59) with click-to-move,
   DRO, jog controls, MDI console, spindle and coolant control, CNC status
 - G-code files and 3D viewer, print history, timelapse, webcam, machine pages
-- Printer farm view
+- CNC Machines view (multi-machine farm)
 
 ## Releases
 
